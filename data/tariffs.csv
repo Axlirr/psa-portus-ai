@@ -1,0 +1,9 @@
+region,policy_type,rate_change,date_range,affected_cargo,impact_level
+Europe,Electronics Tariff,15,2025-01-01 to 2025-12-31,electronics,high
+Asia,Textile Quota,10,2025-02-01 to 2025-06-30,textiles,medium
+Americas,Steel Tariff,25,2025-01-15 to 2025-12-31,steel,high
+Europe,Automotive Standards,8,2025-03-01 to 2025-12-31,automotive,medium
+Asia,Electronics Export,12,2025-01-01 to 2025-12-31,electronics,high
+Americas,Agricultural Import,20,2025-02-15 to 2025-12-31,agricultural,high
+Europe,Pharmaceutical,5,2025-01-01 to 2025-12-31,pharmaceutical,low
+Asia,Machinery Import,18,2025-03-01 to 2025-12-31,machinery,high

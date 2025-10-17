@@ -1,0 +1,11 @@
+vessel_id,route,eta,delay_hours,status,origin,destination,cargo_type,capacity_pct
+V001,Asia-Europe,2025-01-20 08:00:00,0,in_transit,Singapore,Rotterdam,electronics,85
+V002,Asia-Europe,2025-01-21 14:30:00,12,delayed,Shanghai,Hamburg,textiles,92
+V003,Asia-Europe,2025-01-22 10:15:00,0,in_transit,Hong Kong,Antwerp,machinery,78
+V004,Trans-Pacific,2025-01-19 16:45:00,6,delayed,Los Angeles,Tokyo,automotive,88
+V005,Asia-Europe,2025-01-23 09:20:00,24,delayed,Busan,Le Havre,perishable,95
+V006,Trans-Pacific,2025-01-18 12:00:00,0,in_transit,Seattle,Yokohama,electronics,82
+V007,Asia-Europe,2025-01-24 15:30:00,0,in_transit,Taiwan,Felixstowe,textiles,90
+V008,Asia-Europe,2025-01-21 11:45:00,36,delayed,Qingdao,Southampton,perishable,97
+V009,Trans-Pacific,2025-01-20 07:30:00,0,in_transit,Long Beach,Singapore,electronics,86
+V010,Asia-Europe,2025-01-22 13:20:00,18,delayed,Ningbo,Zeebrugge,machinery,83

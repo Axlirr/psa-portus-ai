@@ -1,0 +1,112 @@
+PORTUS AI - Demo Script for PSA Code Sprint 2025
+==================================================
+
+SETUP INSTRUCTIONS:
+1. Install dependencies: pip install -r requirements.txt
+2. Copy env.template to .env and add your OpenAI API key (or set OFFLINE_MODE=true)
+3. Start backend: cd backend && python main.py
+4. Start frontend: cd frontend && streamlit run streamlit_app.py
+5. Open browser to http://localhost:8501
+
+DEMO SCENARIOS TO TEST:
+========================
+
+1. CAPACITY CONSTRAINT ANALYSIS
+   Query: "What's the impact on westbound routes if Singapore hits 95% capacity next week?"
+   Expected: Analysis of Singapore port congestion, vessel rerouting recommendations
+
+2. WEATHER DISRUPTION RESPONSE
+   Query: "Which perishable cargo needs rerouting if a typhoon hits South China Sea?"
+   Expected: Identification of vessels with perishable cargo, alternative route suggestions
+
+3. TRADE POLICY IMPACT
+   Query: "If Europe increases tariffs on electronics, which Asia-Europe vessels should be delayed or rerouted?"
+   Expected: Analysis of electronics cargo, cost optimization recommendations
+
+4. INFRASTRUCTURE DELAY
+   Query: "If Suez canal is delayed 48 hours, which Asia-Europe shipments should reroute, and how?"
+   Expected: Route alternatives via Cape of Good Hope, impact calculations
+
+5. RESILIENCE ASSESSMENT
+   Query: "Which ports have low resilience and need review for upcoming weather risk?"
+   Expected: Port resilience scoring, risk mitigation strategies
+
+FEATURES TO DEMONSTRATE:
+========================
+
+✅ Natural Language Query Processing
+✅ Multi-dataset Analysis (vessels, ports, weather, routes, tariffs)
+✅ Structured JSON Response with Plan, Recommendations, Sources
+✅ Confidence Scoring for Recommendations
+✅ Impact Estimation (time, cost, risk)
+✅ Data Source Attribution
+✅ Simulation Capabilities
+✅ Offline Mode with Mock Responses
+✅ Real-time API Health Monitoring
+✅ Query History and Data Explorer
+✅ Responsive Streamlit UI
+
+TECHNICAL HIGHLIGHTS:
+=====================
+
+- FastAPI backend with CORS support
+- OpenAI GPT-4o integration with structured prompts
+- Pandas-based data engine with intelligent search
+- Streamlit frontend with real-time updates
+- Comprehensive error handling and fallbacks
+- Modular architecture for easy extension
+- Offline capability for demo environments
+- Rich data visualization and metrics
+
+API TESTING:
+============
+
+Test the API directly:
+curl -X POST "http://localhost:8000/api/query" \
+  -H "Content-Type: application/json" \
+  -d '{"query": "What vessels are delayed in Asia-Europe routes?"}'
+
+Health check:
+curl http://localhost:8000/health
+
+Data access:
+curl http://localhost:8000/api/data/vessels
+
+PERFORMANCE NOTES:
+==================
+
+- Response time: < 3 seconds for most queries
+- Handles 100+ vessel records efficiently
+- Supports concurrent users via FastAPI
+- Graceful degradation in offline mode
+- Memory efficient CSV processing
+
+TROUBLESHOOTING:
+================
+
+If API is unreachable:
+- Check if backend is running on port 8000
+- Verify firewall settings
+- Try OFFLINE_MODE=true for demo
+
+If OpenAI API fails:
+- Verify API key in .env file
+- Check API quota and billing
+- Use OFFLINE_MODE=true for testing
+
+If data doesn't load:
+- Check data/*.csv files exist
+- Verify file permissions
+- Check backend logs for errors
+
+SUCCESS METRICS:
+================
+
+✅ All 5 test scenarios return structured responses
+✅ UI displays recommendations with confidence scores
+✅ Data sources are properly attributed
+✅ Simulation features work correctly
+✅ System handles edge cases gracefully
+✅ Offline mode provides realistic mock responses
+✅ API documentation is accessible at /docs
+✅ Health monitoring shows system status

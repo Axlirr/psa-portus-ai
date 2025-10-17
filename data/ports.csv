@@ -1,0 +1,21 @@
+port_id,name,throughput_pct,resilience_score,congestion_flag,region,capacity_mteu,current_utilization
+P001,Singapore,95,0.85,true,Asia,65.8,95
+P002,Rotterdam,88,0.92,false,Europe,15.3,88
+P003,Shanghai,92,0.78,true,Asia,47.3,92
+P004,Hamburg,85,0.89,false,Europe,8.7,85
+P005,Hong Kong,89,0.81,true,Asia,20.1,89
+P006,Antwerp,87,0.94,false,Europe,12.0,87
+P007,Los Angeles,91,0.76,true,Americas,10.7,91
+P008,Tokyo,84,0.88,false,Asia,4.7,84
+P009,Busan,93,0.83,true,Asia,22.9,93
+P010,Le Havre,86,0.90,false,Europe,3.1,86
+P011,Seattle,82,0.87,false,Americas,3.6,82
+P012,Yokohama,79,0.85,false,Asia,2.9,79
+P013,Taiwan,88,0.79,true,Asia,18.4,88
+P014,Felixstowe,90,0.93,false,Europe,4.7,90
+P015,Qingdao,94,0.74,true,Asia,21.0,94
+P016,Southampton,83,0.91,false,Europe,2.8,83
+P017,Long Beach,89,0.77,true,Americas,9.3,89
+P018,Zeebrugge,81,0.92,false,Europe,5.2,81
+P019,Ningbo,96,0.73,true,Asia,31.0,96
+P020,South China Sea,78,0.68,true,Asia,15.2,78

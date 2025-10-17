@@ -1,0 +1,11 @@
+region,event,risk_level,start_date,end_date,impact,severity
+Suez Canal,Storm,high,2025-01-20,2025-01-22,48,severe
+South China Sea,Typhoon,extreme,2025-01-21,2025-01-25,72,critical
+North Sea,Gale,medium,2025-01-19,2025-01-21,24,moderate
+Mediterranean,Heavy Rain,low,2025-01-18,2025-01-20,12,minor
+English Channel,Fog,medium,2025-01-22,2025-01-24,36,moderate
+Pacific Northwest,Storm,high,2025-01-23,2025-01-25,48,severe
+East China Sea,Typhoon,extreme,2025-01-24,2025-01-28,96,critical
+Bay of Bengal,Cyclone,high,2025-01-25,2025-01-27,60,severe
+Arabian Sea,Monsoon,medium,2025-01-26,2025-01-28,30,moderate
+Caribbean,Hurricane,extreme,2025-01-27,2025-01-30,84,critical

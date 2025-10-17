@@ -1,0 +1,9 @@
+route_id,name,transit_days,cost_index,alternative_routes,risk_factors
+R001,Asia-Europe,21,100,Cape of Good Hope (35 days),Suez Canal congestion
+R002,Trans-Pacific,14,85,Panama Canal (16 days),Weather delays
+R003,Asia-Americas,25,95,Cape Horn (45 days),Weather and distance
+R004,Europe-Americas,12,75,Suez Canal (28 days),Weather and congestion
+R005,Intra-Asia,8,60,Multiple alternatives,Weather and congestion
+R006,Cape of Good Hope,35,120,No alternatives,Weather and distance
+R007,Panama Canal,16,90,Suez Canal (21 days),Canal congestion
+R008,Suez Canal,21,100,Cape of Good Hope (35 days),Geopolitical and weather
